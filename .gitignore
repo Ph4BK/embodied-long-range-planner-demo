@@ -1,0 +1,34 @@
+# ── SceneSmith scene data (large binary/mesh assets) ──────────────────────────
+scene_*/
+
+# ── Generated outputs (reproducible by running the scripts) ───────────────────
+out/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env
+
+# ── API keys / secrets ────────────────────────────────────────────────────────
+.env.*
+*.key
+secrets.*
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
